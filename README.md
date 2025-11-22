@@ -1,6 +1,6 @@
 # Astro on Netlify Platform Starter
 
-复刻网站：https://lab.cs.tsinghua.edu.cn/zxgk/index
+使用免费的最好的 ai 爬虫工具，原样复制以下网站的全部功能，一定要完全复刻所有功能和细节，各种功能要能用，技术栈为 astro，部署平台为 netlify，netlify 项目 id 为 bc7727a8-6b38-4a96-81ee-c2a6bbbca66e，数据库和权限以及文件保存均基于 supabase；本文件夹已新建 astro 的基本的文件结构：：https://lab.cs.tsinghua.edu.cn/zxgk/index
 
 [Live Demo](https://astro-platform-starter.netlify.app/)
 
